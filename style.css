@@ -1,0 +1,89 @@
+@import url('https://fonts.googleapis.com/css2?family=Kanit:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+:root{
+    --bg: #404A65;
+    --h1-shadow: #35383F;
+    --text: #ECEDF0;
+    --button: #1F6FB0;
+    --bt-shadow: #23649b;
+}
+*, *::after, *::before{
+    box-sizing: border-box;
+}
+body{
+    background-color: var(--bg);
+    font-family: "Kanit", sans-serif;
+    text-align: center;
+    color: var(--text);
+    height: 95vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+main {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    transform-style: preserve-3d;
+    transition: transform 0.6s;
+}
+main h1{
+    font-size: 4rem;
+    margin: 0;
+    font-weight: 800;
+    text-shadow: 5px 2px 0px #35383f;
+    -webkit-text-stroke-width: 5px;
+    -webkit-text-stroke-color: #35383f;
+}
+main h2{
+    font-size: 1.5rem;
+    font-weight: 500;
+    letter-spacing: 0.01rem;
+}
+main h2:nth-last-of-type(1){
+    margin: 0 0 50px 0;
+}
+main img{
+    margin: 20px 0;
+}
+main button{
+    font-weight: 600;
+    letter-spacing: -0.05rem;
+    text-transform: uppercase;
+    font-size: 1.25rem;
+    color: var(--text);
+    background-color: var(--button);
+    border: none;
+    border-radius: 8px;
+    box-shadow: 0px 4px 0px 0px var(--bt-shadow);
+    padding: 10px 40px;
+    margin: 10px;
+}
+footer{
+    position: relative;
+    bottom: -20px;
+}
+footer a{
+    color: var(--button);
+}
+footer a:hover{
+    color: #1a80d4;
+}
+.coin.flipped {
+    transform: rotateX(360deg);
+    transform-style: preserve-3d;
+    transition: transform 1s;
+}
+@media (max-width: 640px){
+    main h1{
+        font-size: 3rem;
+        -webkit-text-stroke-width: 4px;
+    }
+    main h2{
+        font-size: 1.25rem;
+    }
+    main button{
+        font-size: 1rem;
+    }
+}
