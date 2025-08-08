@@ -20,12 +20,10 @@ function init(){
 }
 function chooseRandomly(){
     result = Math.random() < 0.5 ? "Heads" : "Tails";
-    console.log(result);
     return result;
 }
 function coinFlip(result){
     myCoin = result=="Heads" ? coin.src = ("resources/heads.svg") : coin.src = ("resources/tails.svg");
-    
     return myCoin;
 }
 init();
